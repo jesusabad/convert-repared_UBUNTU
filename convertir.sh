@@ -8,7 +8,7 @@ col_red='\033[31m'
 nc='\033[0m'
 printf "${col_yellow}Ejecutando script ...${nc}\n"
 
-# COMPROBACIÓN DE LA INSTALACIÓN DEL SCRIPT
+# COMPROBACIÓN DE LA INSTALACIÓN DEL SCRIPT.
 if [ ! -e "/usr/local/bin/convertir" ]; then
     printf "${col_yellow}No existe el enlace simbólico, así que lo creo.${nc}\n"
     sudo ln -s "$PWD/convertir.sh" /usr/local/bin/convertir
